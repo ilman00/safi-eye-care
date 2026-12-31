@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { moreDrawings } from "./moreDrawings";
 
 /* Drawings made for the treatment pages, in the logo's navy and red. They fill the width of their parent. */
 
@@ -101,6 +102,7 @@ function EyePair({ active }: { active: "distance" | "near" | "both" }) {
 
 const drawings = {
   /* For the dark area at the top of the page. */
+  ...moreDrawings,
   eyeFront: {
     viewBox: "0 0 560 540",
     label: "Drawing of an eye from the front, with a spiral laser pattern and one small opening near the top",

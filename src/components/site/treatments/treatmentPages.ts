@@ -1,6 +1,10 @@
 import { presbyond } from "./presbyondData";
 import { smilePro } from "./smileProData";
 import type { TreatmentArtName } from "./TreatmentArt";
+import { corneaPages } from "./corneaPages";
+import { lensPages } from "./lensPages";
+import { otherPages } from "./otherPages";
+import { retinaPages } from "./retinaPages";
 
 /* The content of one treatment page. Sections marked with ? are left out of the page when they are missing. */
 export type TreatmentPageData = {
@@ -35,6 +39,10 @@ export type TreatmentPageData = {
 export const treatmentPages: Record<string, TreatmentPageData> = {
   "smile-pro": smilePro,
   presbyond: presbyond,
+  ...corneaPages,
+  ...lensPages,
+  ...retinaPages,
+  ...otherPages,
 };
 
 export function getTreatmentPage(slug: string): TreatmentPageData | undefined {
