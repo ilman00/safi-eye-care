@@ -22,4 +22,4 @@ export const clinic = {
   ] satisfies { icon: ClinicIconName; label: string; href: string }[],
 };
 
-export const booking = { label: "Book Appointment", href: "/contact" };
+export const booking = { label: "Book Appointment", href: "/book" };

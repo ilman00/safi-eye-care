@@ -744,6 +744,43 @@ export const moreDrawings = {
   },
   trifocalPlaced: { viewBox: sideBox, label: "A lens with rings sits where the natural lens was", content: <SideEye lens="rings"><path d="M240 186 432 160M240 200H438M240 214 432 240" stroke={red} strokeWidth="3.5" strokeDasharray="1 9" strokeLinecap="round" /></SideEye> },
 
+  /* ---------- Refractive lens exchange ---------- */
+  rleHero: {
+    viewBox: sideBox,
+    label: "Drawing of an eye from the side. Light passes through an artificial lens and meets on the retina",
+    content: <SideEye dark lens="implant"><path d="M84 148 228 172 438 200 228 228 84 252" fill="#FF5A60" fillOpacity=".16" stroke={pink} strokeWidth="4" strokeLinejoin="round" /><circle cx="438" cy="200" r="9" fill="#fff" /></SideEye>,
+  },
+  rleCompare: {
+    viewBox: "0 0 920 400",
+    label: "Two eyes from the side: one with the natural lens and one with an artificial lens",
+    content: (
+      <>
+        <g transform="translate(-60 -10)"><SideEye /></g>
+        <g transform="translate(400 -10)"><SideEye lens="implant" /></g>
+        <g fill={navy} fontSize="34" fontWeight="700" textAnchor="middle">
+          <text x="240" y="386">Natural lens</text>
+          <text x="700" y="386">Artificial lens</text>
+        </g>
+      </>
+    ),
+  },
+  rleMeasure: {
+    viewBox: sideBox,
+    label: "A light beam measures the length of an eye with a clear lens",
+    content: <SideEye><path d="M92 200H436" stroke={red} strokeWidth="4" strokeDasharray="10 8" /><path d="M136 340H448M148 330l-12 10 12 10M436 330l12 10-12 10" fill="none" stroke={red} strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" /></SideEye>,
+  },
+  rleRemove: {
+    viewBox: sideBox,
+    label: "A thin ultrasound tip breaks up the natural lens and removes it",
+    content: (
+      <SideEye lens="none">
+        <ellipse cx="228" cy="200" rx="25" ry="54" fill="none" stroke={navy} strokeWidth="2.5" strokeDasharray="5 5" />
+        <path d="M216 214l14-8 10 12-12 12zM224 236l12-4 2 10-10 4zM232 176l10 4-4 14-10-6z" fill="#fff" stroke={navy} strokeWidth="3" strokeLinejoin="round" />
+        <path d="M100 66 222 192" stroke={red} strokeWidth="9" strokeLinecap="round" />
+      </SideEye>
+    ),
+  },
+
   /* ---------- Retina: diabetic eye care, retinal surgery, injections and Pascal laser ---------- */
   diabeticHero: { viewBox: "55 5 290 280", label: "Drawing of a retina with small bleeds and yellow deposits caused by diabetes", content: <Retina>{damage}</Retina> },
   diabeticCompare: {

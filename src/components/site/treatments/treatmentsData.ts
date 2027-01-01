@@ -12,6 +12,7 @@ export const treatments: Treatment[] = [
   { name: "PRK", slug: "prk", icon: "prk" },
   { name: "Cataract & Phaco Surgery", slug: "cataract-surgery", icon: "cataract" },
   { name: "ICL (Implantable Lens)", slug: "icl", icon: "icl" },
+  { name: "Refractive Lens Exchange", slug: "refractive-lens-exchange", icon: "exchange" },
   { name: "Trifocal & Premium Lenses", slug: "trifocal-lenses", icon: "lens" },
   { name: "Corneal Cross-Linking (CXL)", slug: "cxl", icon: "cxl" },
   { name: "YAG & Argon Laser", slug: "yag-argon-laser", icon: "yag" },

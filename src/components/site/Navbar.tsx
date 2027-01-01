@@ -20,7 +20,7 @@ const clinic = {
   ] satisfies { icon: IconName; label: string; href: string }[],
 };
 
-const booking = { label: "Book Appointment", href: "/contact" };
+const booking = { label: "Book Appointment", href: "/book" };
 
 type MenuItem = { label: string; href?: string; children?: { label: string; href: string }[] };
 
@@ -47,6 +47,7 @@ const menu: MenuItem[] = [
       { label: "Contact Us", href: "/contact" },
       { label: "Careers", href: "/careers" },
       { label: "Blog", href: "/blog" },
+      { label: "Gallery", href: "/gallery" },
     ],
   },
 ];
@@ -202,15 +203,13 @@ type DesktopItemProps = { item: MenuItem; pathname: string; open: boolean; setOp
 function DesktopItem({ item, pathname, open, setOpen }: DesktopItemProps) {
   const toggle = useRef<HTMLButtonElement>(null);
   const active = isActive(item, pathname);
-  const text = `whitespace-nowrap rounded py-2 text-[13px] font-semibold transition-colors xl:text-sm ${focusRing} ${
-    active || open ? "text-primary" : "text-slate-700 hover:text-primary"
-  }`;
+  const text = `whitespace-nowrap rounded py-2 text-[13px] font-semibold transition-colors xl:text-sm ${focusRing} ${active || open ? "text-primary" : "text-slate-700 hover:text-primary"
+    }`;
   const underline = (
     <span
       aria-hidden="true"
-      className={`absolute inset-x-2 bottom-0 h-0.5 origin-left bg-primary transition-transform duration-300 xl:inset-x-3 ${
-        active || open ? "scale-x-100" : "scale-x-0 group-hover:scale-x-100"
-      }`}
+      className={`absolute inset-x-2 bottom-0 h-0.5 origin-left bg-primary transition-transform duration-300 xl:inset-x-3 ${active || open ? "scale-x-100" : "scale-x-0 group-hover:scale-x-100"
+        }`}
     />
   );
 
@@ -264,9 +263,8 @@ function DesktopItem({ item, pathname, open, setOpen }: DesktopItemProps) {
       {/* The top padding keeps the mouse inside the item on its way down to the list.
           About, the last menu, lines up on the right so it stays on the screen. */}
       <div
-        className={`absolute ${item.href ? "left-0" : "right-0"} top-full w-[270px] pt-3 transition-all duration-200 ${
-          open ? "visible translate-y-0 opacity-100" : "invisible translate-y-2 opacity-0"
-        }`}
+        className={`absolute ${item.href ? "left-0" : "right-0"} top-full w-[270px] pt-3 transition-all duration-200 ${open ? "visible translate-y-0 opacity-100" : "invisible translate-y-2 opacity-0"
+          }`}
       >
         <ul className="max-h-[calc(100dvh-8rem)] overflow-y-auto rounded-2xl border border-slate-100 bg-white p-2 shadow-[0_40px_100px_-15px_rgba(15,23,42,0.25)]">
           {item.children.map((child) => (

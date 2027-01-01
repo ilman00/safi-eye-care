@@ -24,6 +24,7 @@ const quickLinks: FooterLink[] = [
   { label: "Contact Us", href: "/contact" },
   { label: "Careers", href: "/careers" },
   { label: "Blog", href: "/blog" },
+  { label: "Gallery", href: "/gallery" },
 ];
 
 /* Comes from the treatments data file, so it always matches the cards and the menu. */

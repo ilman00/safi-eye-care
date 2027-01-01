@@ -331,4 +331,112 @@ export const lensPages: Record<string, TreatmentPageData> = {
       ],
     },
   },
+
+  "refractive-lens-exchange": {
+    meta: {
+      title: "Refractive Lens Exchange (RLE) | Safi Eye Care",
+      description: "How refractive lens exchange replaces the natural lens to reduce the need for glasses, who it may suit, its risks, and how it compares with laser and ICL.",
+    },
+    hero: {
+      heading: "Refractive lens exchange,",
+      highlight: "a new lens to depend less on glasses",
+      text: "The natural lens inside the eye is replaced with a clear artificial one, chosen for your prescription. It is mostly considered after 50, when laser treatment is not the best choice.",
+      button: "Book a Lens Assessment",
+      points: ["Same steps as cataract surgery", "Can correct high prescriptions", "Choice of lens implants"],
+      art: "rleHero",
+    },
+    intro: {
+      heading: "What Is Refractive Lens Exchange?",
+      text: "Refractive lens exchange, or RLE, is the same operation as cataract surgery. The difference is the reason for it. In cataract surgery the natural lens is cloudy. In RLE it is still clear or almost clear, and it is replaced to correct the prescription. The new lens stays in the eye for life.",
+      art: "rleCompare",
+      caption: "The eye seen from the side, with the natural lens and with an artificial lens in its place.",
+    },
+    reasons: {
+      heading: "Why Patients Ask About RLE",
+      items: [
+        { title: "Their prescription is too high for laser", text: "RLE can correct a wide range of short sight and long sight, because the lens is chosen for the eye." },
+        { title: "They need glasses for reading too", text: "Trifocal and extended-focus lenses can cover more than one distance. A standard lens usually covers one." },
+        { title: "They will not need cataract surgery later", text: "The natural lens is gone, so a cataract cannot form in that eye. This alone is not a reason to have surgery early." },
+      ],
+      art: "lensRanges",
+      caption: "A simple picture of the distances each type of lens covers. The real ranges are different for each person.",
+    },
+    journey: {
+      heading: "Your RLE Journey",
+      text: "From the first eye test to the last check-up, this is what usually happens.",
+      steps: [
+        { title: "Eye examination", text: "We test your vision and check the cornea, the retina, the eye pressure and the natural lens. The retina matters most if you are very short-sighted." },
+        { title: "Comparing your options", text: "You talk about glasses, laser, ICL and RLE, and about the risks. This operation is a choice, so take the time you need." },
+        { title: "Measurements and lens choice", text: "Scans help the doctor choose the power of the new lens. You decide together which type fits your daily life." },
+        { title: "Surgery day", text: "The eye is numbed and you are usually awake. It often takes about 20 minutes for each eye, and you go home the same day with someone to accompany you." },
+        { title: "Recovery", text: "Sight often improves within a few days and settles over some weeks. Use your drops, do not rub the eye, and ask when you can drive, swim and play sport." },
+      ],
+    },
+    procedure: {
+      heading: "How the Lens Is Exchanged",
+      text: "The surgeon works through a very small opening that usually needs no stitches.",
+      stages: [
+        { art: "rleMeasure", title: "Measure the eye", text: "Light beams measure the length of the eye and the curve of the cornea." },
+        { art: "rleRemove", title: "Remove the natural lens", text: "A thin ultrasound tip breaks it up and draws it out. The thin membrane around it stays." },
+        { art: "phacoImplant", title: "Place the new lens", text: "The folded lens goes in through the same opening and unfolds inside the membrane." },
+      ],
+    },
+    comparison: {
+      heading: "RLE, Laser and ICL Compared",
+      text: "Age, prescription and the health of the eye decide which one is safer.",
+      columns: [{ label: "Lens Exchange" }, { label: "Laser (LASIK)", slug: "femto-lasik" }, { label: "ICL", slug: "icl" }],
+      rows: [
+        { label: "How it works", values: ["Replaces the natural lens", "Reshapes the cornea", "Adds a lens in front of the natural one"] },
+        { label: "Often considered", values: ["After 50", "From 18, with a stable prescription", "From about 21 to 45"] },
+        { label: "High prescriptions", values: ["Often possible", "Up to a limit", "Often possible for short sight"] },
+        { label: "Reading glasses", values: ["Needed less with some lens types", "Usually needed from the forties", "Usually needed from the forties"] },
+        { label: "Can it be undone?", values: ["No, the natural lens cannot be put back", "No", "The lens can be taken out"] },
+      ],
+      note: "This is general information. Your doctor will tell you what applies to your eyes.",
+    },
+    suitability: {
+      heading: "Is RLE Right for You?",
+      text: "A healthy lens is removed, so the doctor weighs the risks carefully. These lists show what matters.",
+      good: {
+        title: "It may suit you if",
+        items: [
+          { title: "You are over 50", text: "The natural lens has already lost most of its ability to focus up close." },
+          { title: "Your prescription is high", text: "Especially if you are long-sighted and laser is not suitable." },
+          { title: "A cataract is just starting", text: "Replacing the lens treats both problems in one operation." },
+          { title: "The rest of your eye is healthy", text: "The new lens can only work well with a healthy cornea and retina." },
+        ],
+      },
+      notGood: {
+        title: "Another option may be better if",
+        items: [
+          { title: "You are under 50", text: "You would lose the natural near focus you still have. Laser or ICL may be better." },
+          { title: "You are very short-sighted", text: "The risk of a retinal detachment is higher, above all in younger people." },
+          { title: "You have retina or nerve disease", text: "Such as macular disease or advanced glaucoma." },
+          { title: "You are happy with glasses", text: "Glasses have no surgical risk, and there is no medical need to operate." },
+        ],
+      },
+      button: "Book Your Assessment",
+    },
+    lifeAfter: {
+      heading: "Where It Can Help",
+      text: "How much you need glasses depends on your eyes and on the type of lens.",
+      cards: [
+        { art: "glasses", title: "Daily routine", text: "Less time spent looking for glasses or changing between two pairs." },
+        { art: "computer", title: "Work and home", text: "Some lenses also cover the middle distance, such as a screen or a cooker." },
+        { art: "travel", title: "Travel", text: "See signs and scenery with fewer things to carry." },
+      ],
+    },
+    faq: {
+      heading: "Questions About Refractive Lens Exchange",
+      text: "Short answers to what patients often ask. Your doctor can tell you more about your own eyes.",
+      items: [
+        { question: "Is it the same as cataract surgery?", answer: "The operation is the same. The reason is different: RLE is done to reduce the need for glasses, while cataract surgery treats a cloudy lens." },
+        { question: "Will I never need glasses again?", answer: "Nobody can promise that. Many people with trifocal lenses rarely use glasses. With a standard lens you will usually need them for reading. A small laser correction is sometimes needed afterwards." },
+        { question: "Are both eyes done on the same day?", answer: "Some surgeons treat both eyes on one day, and others leave some days or weeks between them. The doctor explains what is safer for you." },
+        { question: "Can my sight become cloudy again?", answer: "A cataract cannot form, but the thin membrane behind the new lens can turn cloudy months or years later. A short YAG laser treatment can usually clear it." },
+        { question: "What are the risks?", answer: "Halos and glare are common at first, especially with trifocal lenses. Serious problems are uncommon but can happen in a healthy eye: infection, swelling, a lens that has to be moved or exchanged, a retinal detachment and permanent loss of sight. About 1 in 500 people have a serious, permanent loss of sight. Get help the same day if you see flashes, new floaters or a shadow, or if you have pain or a drop in vision." },
+        { question: "How much does RLE cost?", answer: "Placeholder text. The clinic's price, or how patients can ask for one, goes here. The type of lens usually changes the price." },
+      ],
+    },
+  },
 };

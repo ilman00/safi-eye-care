@@ -77,6 +77,6 @@ export const eyeParts: EyePart[] = [
     name: "Sclera",
     text: "The tough white wall that protects the eye and holds its shape. Lasting redness or pain here should be checked.",
     linksTitle: "Next step",
-    links: [{ label: "Book an eye check-up", href: "/contact" }],
+    links: [{ label: "Book an eye check-up", href: "/book" }],
   },
 ];

@@ -20,9 +20,9 @@ export default function Treatments() {
           <p className="mx-auto mt-4 max-w-2xl text-base font-medium leading-relaxed text-slate-700">{content.text}</p>
         </div>
 
-        <ul className="grid w-full grid-cols-2 gap-3 sm:gap-4 md:gap-6 lg:grid-cols-4">
+        <ul className="flex w-full flex-wrap justify-center gap-3 sm:gap-4 md:gap-6">
           {treatments.map((treatment) => (
-            <li key={treatment.slug}>
+            <li key={treatment.slug} className="w-[calc(50%-0.375rem)] sm:w-[calc(50%-0.5rem)] md:w-[calc(50%-0.75rem)] lg:w-[calc(25%-1.125rem)]">
               <Link
                 href={`/treatments/${treatment.slug}`}
                 className="group flex h-full flex-col items-center rounded-[2rem] border border-slate-100 bg-white px-2 py-6 sm:px-3 text-center shadow-[0_10px_30px_-5px_rgba(0,0,0,0.03)] transition duration-500 hover:shadow-[0_20px_50px_-10px_rgba(0,0,0,0.12)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary motion-safe:hover:-translate-y-1 md:p-8"
