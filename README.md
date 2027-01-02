@@ -20,6 +20,27 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Database and admin login
+
+The public pages work without a database. The admin panel at `/admin/login` needs MySQL or MariaDB.
+
+1. Run `npm install`.
+2. Add these lines to `.env.local` in the project root (never commit this file). The values fit a standard XAMPP setup:
+
+   ```
+   DB_HOST=127.0.0.1
+   DB_PORT=3306
+   DB_USER=root
+   DB_PASSWORD=
+   DB_NAME=safi_eye_care
+   ```
+
+   Write a `$` in the password as `\$`.
+3. Start MySQL, then run `npm run db:migrate`. It creates the database and its tables.
+4. Run `npm run admin:create` to add your account. Run it again with the same email to reset a password.
+
+After changing `src/server/db/schema.ts`, run `npm run db:generate`, then `npm run db:migrate`, and commit the new files in `drizzle/`.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
